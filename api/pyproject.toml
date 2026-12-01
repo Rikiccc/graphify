@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-api"
+version = "0.1"
+description = "API of the graph explorer: graph model and plugin abstractions."
+dependencies = []
+
+[tool.setuptools.packages.find]
+include = ["graph_api*"]

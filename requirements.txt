@@ -1,0 +1,2 @@
+# Third-party packages with pinned versions.
+# Add the web framework (Flask or Django) and other libraries here once the team decides.

@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graph-core"
+version = "0.1"
+description = "Platform (core) of the graph explorer: plugin recognition, search, filter and communication with plugins."
+dependencies = [
+    "graph-api==0.1"
+]
+
+[tool.setuptools.packages.find]
+include = ["graph_core*"]
