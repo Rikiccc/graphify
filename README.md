@@ -218,36 +218,6 @@ Graphify is developed with the following principles in mind:
 - **Developer Experience** – Plugin interfaces should be intuitive, well-documented, and easy to implement.
 - **Maintainability** – The architecture should make individual components easy to test, modify, and extend.
 
-## Development Roadmap
-
-- [ ] Implement the generic graph data model.
-- [ ] Define the shared API and plugin interfaces.
-- [ ] Implement the core graph manipulation platform.
-- [ ] Implement automatic plugin discovery and loading.
-- [ ] Develop initial data source plugins.
-- [ ] Develop Simple and Block visualizer plugins.
-- [ ] Implement the interactive Main View.
-- [ ] Implement synchronized Tree View and Bird View.
-- [ ] Implement graph search and filtering.
-- [ ] Implement workspace management.
-- [ ] Add the integrated command-line interface.
-- [ ] Write automated tests and documentation.
-- [ ] Improve visualization performance and usability.
-
-## Project Status
-
-Graphify is under active development.
-
-New features, improvements, and additional plugins will be introduced incrementally as the platform evolves.# Graph Explorer
-
-<short description: application for graph visualization with a plugin architecture>
-
-## Team
-- Member 1 (GitHub: @...)
-- Member 2 (GitHub: @...)
-- Member 3 (GitHub: @...)
-- Member 4 (GitHub: @...)
-
 ## Project structure
 | Folder | Python package | Description |
 |---|---|---|
